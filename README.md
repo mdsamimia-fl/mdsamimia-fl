@@ -1,3 +1,6 @@
+<img width="1672" height="941" alt="Neon AI Music and Digital Studio Banner" src="https://github.com/user-attachments/assets/5696c12d-2290-410e-af91-295d9dd22998" />
+
+
 # 💫 About Me:
 ## I’m Md. Sami Miah, working under the brand SRM卝SAMIヅ. I combine digital marketing, creative production, web development and AI-assisted workflows to help businesses, creators and startups build a stronger, clearer and more professional presence online.
 
