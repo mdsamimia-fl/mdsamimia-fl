@@ -1,6 +1,24 @@
 # 💫 About Me:
 I’m Md. Sami Miah, working under the brand SRM卝SAMIヅ. I combine digital marketing, creative production, web development and AI-assisted workflows to help businesses, creators and startups build a stronger, clearer and more professional presence online.
 
+- 🔭 I’m currently working on [fiverr.](https://www.fiverr.com/srmjahid_gb)
+
+- 🌱 I’m currently learning **All of these HTML, CSS, JavaScript, PHP, MySQL, Python**
+
+- 🤝 I’m looking for help with **Professional Web Designer & Developer | WordPress & WooCommerce Expert | Building High-Performance Websites for Businesses and Creators**
+
+- 👨‍💻 All of my projects are available at [https://srmsamifl.vercel.app](https://srmsamifl.vercel.app)
+
+- 📝 I regularly write articles on [https://www.tumblr.com/srmsami-fl](https://www.tumblr.com/srmsami-fl)
+
+- 💬 Ask me about **https://srmsami-fl.github.io**
+  
+- 📫 How to reach me **mdsamimia.fl@gmail.com**
+
+- 📄 Know about my experiences [https://drive.google.com/file/d/1bFvLbEU8zIA-r90bex08cZxMxoIfhQw0/view?usp=sharing](https://drive.google.com/file/d/1bFvLbEU8zIA-r90bex08cZxMxoIfhQw0/view?usp=sharing)
+
+- ⚡ Fun fact **https://dev.to/srmsami_fl**
+
 
 ## 🌐 Socials:
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/https://bsky.app/profile/srmsami-fl.bsky.social) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/NkmVGZwMf) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/srmsami_fl) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/mdsamimia-fl) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/https://www.pinterest.com/srmsami_fl) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@https://www.tiktok.com/@srmsami_fl) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/srmsami_fl) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://www.youtube.com/@srmsami_fl) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@SRM卝SAMIヅ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:srmsamimiah@gmail.com) 
