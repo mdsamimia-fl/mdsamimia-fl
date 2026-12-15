@@ -1,4 +1,5 @@
-<img width="1672" height="941" alt="Neon AI Music and Digital Studio Banner" src="https://github.com/user-attachments/assets/5696c12d-2290-410e-af91-295d9dd22998" />
+<img width="2172" height="724" alt="Md Sami Mia Neon Creative Studio" src="https://github.com/user-attachments/assets/dd71b949-c259-4b45-a962-ebf999341fa6" />
+
 
 
 # 💫 About Me:
