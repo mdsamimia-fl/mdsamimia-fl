@@ -1,7 +1,7 @@
 <img width="2172" height="724" alt="Md Sami Mia Neon Creative Studio" src="https://github.com/user-attachments/assets/dd71b949-c259-4b45-a962-ebf999341fa6" />
 <h6 align="center">Professional Web Designer, Developer & WordPress Expert | Helping Businesses and Creators Build Stunning, Functional Websites</h3>
 
-1234567
+123456
 
 # Hi there! I'm Sami Welcome to my Github profile 👋
 ### I’m Md. Sami Miah, working under the brand SRM卝SAMIヅ. I combine digital marketing, creative production, web development and AI-assisted workflows to help businesses, creators and startups build a stronger, clearer and more professional presence online.
